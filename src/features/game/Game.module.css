@@ -1,0 +1,49 @@
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+  background: var(--background);
+  height: 100dvh;
+}
+
+.header {
+  display: flex;
+  padding: 0.8rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header h3 {
+  color: var(--primary);
+}
+
+.title span {
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.5rem;
+  background: var(--primary);
+  color: #fff;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.timer {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: var(--surface);
+}
+
+.timer i {
+  color: var(--primary);
+}
+
+.timer p {
+  margin: 0;
+  color: var(--gray);
+}

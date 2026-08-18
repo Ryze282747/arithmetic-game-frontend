@@ -1,0 +1,28 @@
+.cardsSection {
+  display: flex;
+  flex-direction: column;
+  margin: 1rem auto;
+  gap: 1.5rem;
+}
+
+.cardsHeading h2, .cardsHeading p {
+  text-align: center;
+}
+
+.cardsHeading h2 {
+  color: var(--text);
+  font-weight: 800;
+}
+
+.cardsHeading p {
+  color: var(--text-secondary);
+}
+
+.cardsContainer {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}

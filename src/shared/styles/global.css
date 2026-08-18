@@ -1,0 +1,13 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background: var(--surface);
+}
+
+body {
+  height: 100dvh;
+  font-family: 'Poppins', Sans-Serif;
+}
