@@ -9,9 +9,11 @@ function Game() {
   const { operation, difficulty } = useParams();
   const capitalize = (word) => word[0].toUpperCase() + word.slice(1);
   
-  const { loading, questions } = useQuestion(operation, difficulty);
+  const { loading, questions, error } = useQuestion(operation, difficulty);
   
   if (loading) return <Loading msg="Get ready to blitz!"/>;
+  
+  if (error) console.error(error); //replace with error component 
   
   return(
     
