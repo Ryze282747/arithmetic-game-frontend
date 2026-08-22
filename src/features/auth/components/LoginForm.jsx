@@ -14,7 +14,7 @@ function LoginForm() {
   const { login } = useAuth();
   
   const { formData, handleChange, resetForm } = useForm({
-    email: "",
+    username: "",
     password: "",
     role: user
   });
