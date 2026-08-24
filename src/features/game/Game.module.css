@@ -10,10 +10,32 @@
   padding: 0.8rem;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
 }
 
 .header h3 {
   color: var(--primary);
+}
+
+.header progress {
+  margin-top: 0.3rem;
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+}
+
+/* Background / empty part */
+
+.header progress::-webkit-progress-bar {
+  background: var(--surface);
+  border-radius: 1rem;
+}
+
+/* Filled part */
+.header progress::-webkit-progress-value {
+  background: var(--primary);
+  transition: width 0.3s ease;
+  border-radius: 1rem;
 }
 
 .title span {

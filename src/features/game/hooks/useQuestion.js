@@ -1,35 +1,25 @@
-import { useState, useEffect } from 'react';
+import { useEffect, useState} from 'react';
 import { getQuestions } from '../../../api/gameApi.js';
 
-function useQuestion(operation, difficulty) {
-  const [loading, setLoading] = useState(null);
+function useQuestion() {
+  
   const [questions, setQuestions] = useState(null);
-  const [error, setError] = useState(null);
+  const [questionIndex, setQuestionIndex] = useState(0);
   
-  const payload = {
-    operation: operation,
-    difficulty: difficulty
-  }
-  
-  const fetchQuestions = async () => {
-    setLoading(true);
-    
-    try {
-      const res = await getQuestions(payload);
-      console.log(res.data);
-    } catch (e) {
-      setError(e);
-    } finally {
-      setLoading(false);
+  const fetchQuestions = async (operation, difficulty) => {
+    const payload = {
+      operation: operation,
+      difficulty: difficulty
     }
     
+    const res = await getQuestions(payload);
+    setQuestions(res.data.questions);
+    
   }
   
-  useEffect(() => {
-    fetchQuestions();
-  }, [operation, difficulty]);
-  
-  return { loading, questions, error }
+  return {
+    questions, fetchQuestions
+  };
   
 }
 

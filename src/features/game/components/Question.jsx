@@ -1,18 +1,27 @@
 import styles from './Question.module.css';
 
-function Question() {
+function Question({ question, nextQuestion}) {
+  
+  const choices = [...question.choices];
+  
+  const handleClick = (e) => {
+    const answer = Number(e.currentTarget.value);
+    const id = question.question_id;
+    
+    nextQuestion(id, answer);
+  }
+  
   return(
     <section className={styles.question}>
       <div className={styles.card}>
         
-        <h3>1 + 1 = ?</h3>
+        <h3>{question.question}</h3>
         
         <div className={styles.choices}>
           
-          <button>1</button>
-          <button>2</button>
-          <button>3</button>
-          <button>4</button>
+          {choices.map((choice) => (
+            <button onClick={handleClick} value={choice} key={choice}>{choice}</button>
+          ))}
           
         </div>
         
