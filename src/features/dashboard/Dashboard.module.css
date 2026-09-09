@@ -1,9 +1,8 @@
 .mainContainer {
-  height: 100dvh;
   display: flex;
   flex-direction: column;
   background: var(--background);
-  padding: 2rem 1rem;
+  padding: 2rem 2rem;
   gap: 1.5rem;
 }
 

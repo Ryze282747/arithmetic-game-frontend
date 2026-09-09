@@ -30,7 +30,6 @@ function LoginForm() {
     
     try {
       const res = await submitLogin(formData);
-      console.log(res);
       resetForm();
     } catch (e) {
       console.error(e);

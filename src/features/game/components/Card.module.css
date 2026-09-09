@@ -1,0 +1,32 @@
+.card {
+  flex-grow: 1;
+  border: 1px solid var(--border);
+  border-radius: 0.8rem;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  background: var(--surface);
+  width: 150px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  border-color: var(--card-border-hover);
+  transform: translateY(-3px);
+}
+
+.icon i {
+  color: var(--primary);
+  font-size: 2rem;
+}
+
+.text h2 {
+  color: var(--text);
+}
+
+.text p {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+}

@@ -1,28 +1,37 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 
 function useTimer(initialVal) {
   
   const [time, setTime] = useState(initialVal);
   const [running, setRunning] = useState(false);
   
+  const startTime = useRef(null);
+  
   useEffect(() => {
     
     if (!running) return;
     
     const interval = setInterval(() => {
-      setTime(prev => prev + 1);
-    }, 1000);
+      setTime((Date.now() - startTime.current) / 1000);
+    }, 100);
     
     return () => clearInterval(interval);
     
-  }, [running])
+  }, [running, startTime])
   
-  const startTimer = () => setRunning(true);
-  const stopTimer = () => setRunning(false);
+  const startTimer = () => {
+    startTime.current = Date.now();
+    setRunning(true);
+  }
+  const stopTimer = () =>{
+    setRunning(false);
+    startTime.current = null;
+  } 
   
   const resetTimer = () => {
     setTime(initialVal);
     setRunning(false);
+    startTime.current = null;
   }
   
   return {

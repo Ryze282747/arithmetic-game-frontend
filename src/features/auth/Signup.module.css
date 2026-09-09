@@ -2,7 +2,6 @@
   display: flex;
   flex-wrap: wrap;
   background: var(--background);
-  border-bottom: 1px solid var(--border);
   justify-content: center;
   align-items: center;
 }

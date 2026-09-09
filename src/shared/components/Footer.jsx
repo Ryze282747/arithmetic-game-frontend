@@ -15,10 +15,6 @@ function Footer() {
     return null;
   }
   
-  if (user) {
-    return null;
-  }
-  
   return (
     <footer className={styles.footer}>
 

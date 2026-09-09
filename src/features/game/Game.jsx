@@ -39,7 +39,7 @@ function Game() {
         
         <div className={styles.timer}>
           <i className="ri-timer-line"></i>
-          <span>{time}</span>
+          <span>{time.toFixed(1)}</span>
           <p>s</p>
         </div>
         

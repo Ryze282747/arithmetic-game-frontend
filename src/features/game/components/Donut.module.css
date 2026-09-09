@@ -1,0 +1,30 @@
+.donut {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+
+  background: conic-gradient(
+    var(--primary) var(--percentage),
+    #e5e7eb var(--percentage)
+  );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.donut span {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+
+  background: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text);
+}
