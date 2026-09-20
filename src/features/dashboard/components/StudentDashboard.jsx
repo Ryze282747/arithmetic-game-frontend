@@ -1,3 +1,4 @@
+import LeaderboardContent from '../../leaderboard/components/LeaderboardContent.jsx';
 import Loading from '../../../shared/components/Loading.jsx';
 import { Options } from '../constants/optionConfig.js';
 import useDashboard from '../hooks/useDashboard.js';
@@ -57,6 +58,14 @@ function StudentDashboard() {
         })}
         
       </section>
+      
+      
+      <section className={styles.header}>
+        <i className="ri-trophy-line"></i>
+        <h3>Leaderboard</h3>
+      </section>
+      
+      <LeaderboardContent/>
       
     </main>
     

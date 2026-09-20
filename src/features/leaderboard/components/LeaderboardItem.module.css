@@ -1,0 +1,56 @@
+.leaderboardItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  transition: 0.3s;
+}
+
+.leaderboardItem p {
+  color: var(--text);
+}
+
+.leaderboardItem span {
+  color: var(--primary);
+  margin-left: auto;
+}
+
+.leaderboardItem:hover {
+  transform: translateY(-2px);
+}
+
+.rankIcon {
+  font-size: 28px;
+}
+
+.gold {
+  color: #f5b301;
+}
+
+.silver {
+  color: #9ca3af;
+}
+
+.bronze {
+  color: #b87333;
+}
+
+.leaderboardItem .lowerRankIcon {
+  font-size: 19px;
+  color: var(--text-secondary);
+}
+
+.active {
+  border: 1px solid var(--border);
+  border-radius: 0.8rem;
+  background: var(--background);
+  transition: 0.2s;
+}
+
+.active p {
+  color: var(--text);
+}
+
+.active:hover {
+  border-color: var(--primary);
+}
